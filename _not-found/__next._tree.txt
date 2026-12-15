@@ -1,4 +1,4 @@
-:HL["/cavintrip-test/_next/static/css/668af3476a824184.css","style"]
+:HL["/cavintrip-test/_next/static/css/78d571191b916aa2.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"pW8fobTlURq3FDpKrCUP-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"piyKXoyWPyYnZdTCENNgq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
